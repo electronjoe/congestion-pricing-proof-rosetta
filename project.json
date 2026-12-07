@@ -114,9 +114,9 @@
   },
   "hosting": {
     "decision": "github",
-    "repository": "https://github.com/electronjoe/congestion-pricing-proof-atlas",
+    "repository": "https://github.com/electronjoe/congestion-pricing-proof-rosetta",
     "visibility": "public",
-    "site": "https://electronjoe.github.io/congestion-pricing-proof-atlas/",
+    "site": "https://electronjoe.github.io/congestion-pricing-proof-rosetta/",
     "lean_ci": "enabled",
     "lean_ci_level": "paranoid"
   },

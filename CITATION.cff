@@ -1,14 +1,14 @@
 cff-version: 1.2.0
-message: "If you use this Lean 4 formalization or Proof Atlas, please cite the paper below."
-title: "Joint Network-and-Server Congestion in Multi-Source Traffic Allocation: Proof Atlas"
+message: "If you use this Lean 4 formalization or Proof Rosetta, please cite the paper below."
+title: "Joint Network-and-Server Congestion in Multi-Source Traffic Allocation: Proof Rosetta"
 type: software
 authors:
   - family-names: Sarkar
     given-names: Tamoghna
   - family-names: Krishnamachari
     given-names: Bhaskar
-repository-code: "https://github.com/electronjoe/congestion-pricing-proof-atlas"
-url: "https://electronjoe.github.io/congestion-pricing-proof-atlas/"
+repository-code: "https://github.com/electronjoe/congestion-pricing-proof-rosetta"
+url: "https://electronjoe.github.io/congestion-pricing-proof-rosetta/"
 license: MIT
 preferred-citation:
   type: article

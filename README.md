@@ -1,10 +1,10 @@
-# Joint Network-and-Server Congestion in Multi-Source Traffic Allocation — Proof Atlas
+# Joint Network-and-Server Congestion in Multi-Source Traffic Allocation — Proof Rosetta
 
-[![Verify Lean claims](https://github.com/electronjoe/congestion-pricing-proof-atlas/actions/workflows/verify-lean.yml/badge.svg)](https://github.com/electronjoe/congestion-pricing-proof-atlas/actions/workflows/verify-lean.yml)
+[![Verify Lean claims](https://github.com/electronjoe/congestion-pricing-proof-rosetta/actions/workflows/verify-lean.yml/badge.svg)](https://github.com/electronjoe/congestion-pricing-proof-rosetta/actions/workflows/verify-lean.yml)
 
-Lean 4 formalization and interactive Proof Atlas for **Tamoghna Sarkar and Bhaskar Krishnamachari**, *Joint Network-and-Server Congestion in Multi-Source Traffic Allocation: A Convex Formulation and Price-Based Decentralization (Extended Version)*, [`arXiv:2602.03246v2`](https://arxiv.org/abs/2602.03246v2) (3 Sep 2026).
+Lean 4 formalization and interactive Proof Rosetta for **Tamoghna Sarkar and Bhaskar Krishnamachari**, *Joint Network-and-Server Congestion in Multi-Source Traffic Allocation: A Convex Formulation and Price-Based Decentralization (Extended Version)*, [`arXiv:2602.03246v2`](https://arxiv.org/abs/2602.03246v2) (3 Sep 2026).
 
-- **Live Proof Atlas & Progress Dashboard:** https://electronjoe.github.io/congestion-pricing-proof-atlas/
+- **Live Proof Rosetta & Progress Dashboard:** https://electronjoe.github.io/congestion-pricing-proof-rosetta/
 - **Verification Manifest:** [`dist/VERIFICATION.md`](dist/VERIFICATION.md)
 
 ## Formalized Results (Section IV)
@@ -38,7 +38,7 @@ lake build Statements Routine Proofs Examples Assembly Challenge Solution
 lake env leanchecker --fresh Solution
 ```
 
-To regenerate the static Proof Atlas explorer, dashboard, and verification manifest:
+To regenerate the static Proof Rosetta explorer, dashboard, and verification manifest:
 
 ```bash
 python3 tools/proof-atlas/scripts/atlas.py build .
@@ -47,4 +47,4 @@ python3 tools/proof-atlas/scripts/atlas.py manifest .
 
 ## AI-Use & Provenance Disclosure
 
-This Lean 4 formalization, Proof Atlas scaffolding, and independent correspondence analyses were authored with AI assistance (Antigravity / Gemini) and verified mechanically by the Lean 4 kernel (`v4.33.1`) and GitHub Actions paranoid CI (`Challenge.lean`/`Solution.lean` + offline independent kernel checking).
+This Lean 4 formalization, Proof Rosetta scaffolding, and independent correspondence analyses were authored with AI assistance (Antigravity / Gemini) and verified mechanically by the Lean 4 kernel (`v4.33.1`) and GitHub Actions paranoid CI (`Challenge.lean`/`Solution.lean` + offline independent kernel checking).
